@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim",
+    "scores": {
+      "Physics": 90,
+      "Chemistry": 85,
+      "Math": 92,
+      "Biology": 78,
+      "English": 80
+    }
+  },
+  {
+    "id": 2,
+    "name": "Karim",
+    "scores": {
+      "Physics": 75,
+      "Chemistry": 70,
+      "Math": 88,
+      "Biology": 82,
+      "English": 76
+    }
+  },
+  {
+    "id": 3,
+    "name": "Sumaiya",
+    "scores": {
+      "Physics": 95,
+      "Chemistry": 89,
+      "Math": 94,
+      "Biology": 90,
+      "English": 85
+    }
+  },
+  {
+    "id": 4,
+    "name": "Hasan",
+    "scores": {
+      "Physics": 68,
+      "Chemistry": 72,
+      "Math": 80,
+      "Biology": 75,
+      "English": 70
+    }
+  },
+  {
+    "id": 5,
+    "name": "Ayesha",
+    "scores": {
+      "Physics": 88,
+      "Chemistry": 91,
+      "Math": 86,
+      "Biology": 84,
+      "English": 90
+    }
+  }
+]
